@@ -1,0 +1,13 @@
+CAPSTONE K=11 CHECKLIST
+[ ] Add your name to Report_Template.md
+[ ] Add CPU.hdl, Memory.hdl, Computer.hdl and supporting lab chips in partA/
+[ ] Run CPU.tst and save screenshot
+[ ] Run Memory.tst and save screenshot
+[ ] Run ComputerAdd.tst and save screenshot
+[ ] Run ComputerMax.tst and save screenshot
+[ ] Run ComputerRect.tst and save screenshot
+[ ] Run: python assembler.py Box.asm
+[ ] Test Box.hack in CPU Emulator; press/release a key
+[ ] Add screenshot of the displayed box to report
+[ ] Export report to PDF (3–4 pages)
+[ ] Upload capstone/ folder to your existing GitHub lab repository
